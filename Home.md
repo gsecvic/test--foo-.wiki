@@ -1,4 +1,11 @@
 Welcome to the test wiki!1
+
+- [ ] a task list item
+- [ ] list syntax required
+- [ ] normal **formatting**, @mentions, #1234 refs
+- [ ] incomplete
+- [x] completed
+
 <div id=123 class=345>foo</div>
 
 <div id=wrapper class=history></div>
