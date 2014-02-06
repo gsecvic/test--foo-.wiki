@@ -7,4 +7,9 @@ Welcome to the test wiki!1
     <input>
   </td>
 </div>
+
+<div class=history>
+  <a class=action-compare-revision href=google.com>link</a>
+</dvi>
+
 <img src=404>123
