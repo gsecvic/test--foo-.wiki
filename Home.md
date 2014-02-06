@@ -6,6 +6,7 @@ Welcome to the test wiki!1
 - [ ] incomplete
 - [x] completed
 
+<a data-foo=bar>xxxx</a>
 <div id=123 class=345>foo</div>
 
 <div id=wrapper class=history></div>
