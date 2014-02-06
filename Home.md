@@ -7,6 +7,7 @@ Welcome to the test wiki!1
     <input>
   </td>
 </div>
+<div class=avatar-stack></div>
 
 <div class=history>
   <a class=action-compare-revision href=google.com>link</a>
